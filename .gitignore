@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# 虚拟环境
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# FAISS 向量数据库（根据大小决定是否上传）
+# faiss/
+
+# 文档文件（可能包含敏感信息）
+*.pdf
+*.docx
+*.txt
+!requirements.txt
+!README.md
+
+# 日志
+*.log
+
+# 临时文件
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+
